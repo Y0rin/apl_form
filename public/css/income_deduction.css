@@ -1,0 +1,149 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    padding: 20px;
+}
+
+.top-nav {
+  margin-bottom: 20px;
+}
+
+.steps-nav {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.step-btn {
+  background-color: #f0f0f0;
+  color: #3e86c4;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.step-btn.active {
+  background-color: #3e86c4;
+  color: white;
+}
+
+.form-container {
+    background: #fff;
+    padding: 25px;
+    max-width: 900px;
+    margin: auto;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h2, h3 {
+    background-color: #3e86c4;
+    color: white;
+    padding: 10px;
+    border-radius: 4px;
+}
+
+.required {
+    color: red;
+    font-weight: bold;
+}
+
+.top-info label,
+.salary-month label {
+    margin-right: 10px;
+}
+
+.top-info input,
+.salary-month select,
+.loan-info input,
+.loan-info select {
+    margin-bottom: 10px;
+    margin-right: 10px;
+}
+
+.salary-month {
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+.income-deduction-table table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 15px;
+}
+
+.income-deduction-table th,
+.income-deduction-table td {
+    border: 1px solid #ccc;
+    padding: 8px;
+}
+
+.income-deduction-table input {
+    width: 100%;
+    padding: 4px;
+    box-sizing: border-box;
+}
+
+.add-btn {
+    background-color: #f0c040;
+    padding: 6px 12px;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.loan-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.loan-table th, .loan-table td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: center;
+}
+
+.no-data {
+    background-color: #eaffea;
+}
+
+.loan-info {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.loan-info label {
+    margin-bottom: 10px;
+}
+
+.btn-row {
+    margin-top: 20px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.btn-row button {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn-row button:nth-child(1) {
+    background-color: #f0f0f0;
+}
+
+.btn-row button:nth-child(2) {
+    background-color: #3cb371;
+    color: white;
+}
+
+.btn-row button:nth-child(3) {
+    background-color: #007bff;
+    color: white;
+}

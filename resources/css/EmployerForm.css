@@ -1,0 +1,130 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #e9f6fb;
+}
+
+label {
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.form-header {
+  margin-bottom: 30px;
+  padding: 10px 20px;
+  background-color: rgb(14, 91, 129);
+  border-radius: 8px;
+  color: white;
+}
+
+.form-header h2 {
+  font-size: 28px;
+  color: #ffffff;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+}
+
+.form-header p {
+  font-size: 14px;
+  color: #ffffff;
+  margin: 0;
+}
+
+.red-dot {
+  color: red;
+  font-weight: bold;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 30px auto 100px auto;
+  padding: 20px;
+  background-color: #f0f8ff;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.top-nav {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.steps-nav {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.step-btn {
+  flex: 1;
+  min-width: 180px;
+  padding: 10px 10px;
+  font-weight: bold;
+  background-color: #e0f0ff;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.step-btn.active {
+  background-color: #00aaff;
+  color: white;
+}
+
+.form-section {
+  width: 100%;
+}
+
+.EmployerInfo {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.EmployerInfo td {
+  padding: 10px;
+  vertical-align: top;
+}
+
+input[type="text"],
+input[type="tel"],
+input[type="number"],
+select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  box-sizing: border-box;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.form-footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: white;
+  padding: 15px 0;
+  text-align: center;
+  box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+}
+
+.nav-btn {
+  padding: 10px 20px;
+  margin: 0 10px;
+  font-size: 16px;
+  font-weight: bold;
+  background: none;
+  color: #00aaff;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.nav-btn:hover {
+  background-color: #00aaff;
+  color: white;
+}

@@ -1,0 +1,143 @@
+.red-dot, .required {
+    color: red;
+    font-weight: bold;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    padding: 20px;
+}
+
+label {
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+/* Container styling */
+.container {
+    background: #fff;
+    padding: 25px;
+    max-width: 900px;
+    margin: auto;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Header styling */
+.form-header {
+    margin-bottom: 30px;
+    padding: 20px; /* Increased padding for better containment */
+    background-color: #3e86c4;
+    color: white;
+    border-radius: 4px;
+    /* Remove extra padding from child elements */
+}
+
+.form-header h2,
+.form-header p {
+    padding: 0; /* Remove default padding from h2 and p */
+    margin-bottom: 10px;
+}
+
+.form-header h2 {
+    font-size: 28px;
+    color: #ffffff;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+.form-header p {
+    font-size: 14px;
+    color: #ffffff;
+    margin: 0;
+}
+
+/* Table styling */
+.Spouse {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 15px;
+}
+
+.Spouse th,
+.Spouse td {
+    border: 1px solid #ccc;
+    padding: 8px;
+}
+
+.Spouse input,
+.Spouse select {
+    width: 100%;
+    padding: 4px;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+    margin-right: 10px;
+}
+
+/* Step navigation styling */
+.top-nav {
+    margin-bottom: 20px;
+}
+
+.steps-nav {
+    display: flex;
+    gap: 10px;
+}
+
+.step-btn {
+    background-color: #f0f0f0;
+    color: #3e86c4;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.step-btn.active {
+    background-color: #3e86c4;
+    color: white;
+}
+
+/* Footer buttons styling */
+.form-footer {
+    margin-top: 20px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    background-color: white;
+    padding: 15px 0;
+    text-align: center;
+    box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1);
+    border-radius: 0 0 8px 8px;
+}
+
+.nav-btn {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.nav-btn.prev-btn {
+    background-color: #f0f0f0;
+    color: #3e86c4;
+}
+
+.nav-btn.save-next-btn {
+    background-color: #3cb371;
+    color: white;
+}
+
+.nav-btn.finish-btn {
+    background-color: #007bff;
+    color: white;
+}
+
+.nav-btn:hover {
+    opacity: 0.85;
+}

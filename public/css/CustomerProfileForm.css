@@ -1,0 +1,190 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f5f5f5;
+    display: block;
+    justify-content: unset;
+    align-items: unset;
+    padding: 20px;
+    min-height: 100vh;
+}
+
+.container {
+    width: 100%;
+    max-width: 900px;
+    background: #fff;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    border-radius: 8px;
+    margin: auto;
+    overflow: hidden;
+    display: block;
+    flex-direction: unset;
+    padding: 25px;
+}
+
+.top-nav {
+    width: 100%;
+    background-color: unset;
+    padding: 0;
+    border-bottom: none;
+    margin-bottom: 20px;
+}
+
+.top-nav h1 {
+    margin-bottom: 10px;
+    font-size: 28px;
+    color: #3e86c4;
+    font-weight: bold;
+}
+
+.steps-nav {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 0;
+    
+}
+
+.step-btn {
+    background-color: #f0f0f0;
+    color: #3e86c4;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.step-btn:hover {
+    background-color: #3e86c4;
+    color: white;
+    opacity: 0.35;
+    transition: background-color 0.3s ease;
+
+}
+
+.step-btn.active {
+    background-color: #3e86c4;
+    color: white;
+}
+
+.form-section {
+    padding: 0;
+}
+
+.form-header {
+    background-color: #3e86c4;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 4px;
+}
+
+.red-dot {
+    color: red;
+    font-weight: bold;
+}
+
+form label {
+    font-weight: bold;
+    color: #333;
+    display: block;
+    margin-bottom: 5px;
+}
+
+form input, form select {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+
+table.CustomerProfile {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 15px;
+}
+
+table.CustomerProfile td {
+    padding: 8px;
+    vertical-align: top;
+    width: 20%;
+}
+
+
+button {
+    margin-top: 20px;
+    padding: 8px 15px;
+    background-color: #3cb371;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    color: white;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    opacity: 0.85;
+    background-color: #007bff;
+}
+
+.CustomerProfileForm{
+    background-color: #3e86c4;
+    padding: 10px;
+    text-align: center;
+    margin-bottom: 15px;
+    color: white;
+    border-radius: 4px;
+}
+
+.agent-section {
+    margin-top: 0px;
+}
+
+.section-title {
+    display: block;
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin-bottom: 0px;
+}
+
+.agent-inputs {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.short-input {
+    width: 80px;
+}
+
+.long-input {
+    width: 300px;
+}
+
+.agent-button {
+    padding: 6px 12px;
+    cursor: pointer;
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-weight: bold;
+    color: rgb(102, 170, 247);
+}
+
+.CustomerAgent {
+    background-color: #3e86c4;
+    padding: 10px;
+    text-align: center;
+    margin-bottom: 15px;
+    color: white;
+    border-radius: 4px;
+}

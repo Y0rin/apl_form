@@ -1,0 +1,153 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+  padding: 20px;
+  margin: 0;
+}
+
+label {
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.form-header {
+  margin-bottom: 30px;
+  padding: 20px;
+  background-color: #3e86c4;
+  color: white;
+  border-radius: 4px;
+}
+
+.form-header h2 {
+  font-size: 28px;
+  color: #ffffff;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+}
+
+.form-header p {
+  font-size: 14px;
+  color: #ffffff;
+  margin: 0;
+}
+
+.red-dot {
+  color: red;
+  font-weight: bold;
+}
+
+.container {
+  background: #fff;
+  padding: 25px;
+  max-width: 900px;
+  margin: auto;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.top-nav {
+  margin-bottom: 20px;
+}
+
+.steps-nav {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.step-btn {
+  background-color: #f0f0f0;
+  color: #3e86c4;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.step-btn.active {
+  background-color: #3e86c4;
+  color: white;
+}
+
+.form-section {
+  width: 100%;
+  padding: 0;
+}
+
+.EmployerInfo {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 15px;
+}
+
+.EmployerInfo td {
+  padding: 8px;
+  vertical-align: top;
+}
+
+input[type="text"],
+input[type="tel"],
+input[type="number"],
+select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  box-sizing: border-box;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
+
+.form-footer {
+  margin-top: 20px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  background-color: white;
+  padding: 15px 0;
+  text-align: center;
+  box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1);
+  border-radius: 0 0 8px 8px;
+}
+
+.nav-btn {
+  padding: 8px 15px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.nav-btn.prev-btn {
+  background-color: #f0f0f0;
+  color: #3e86c4;
+}
+
+.nav-btn.save-next-btn {
+  background-color: #3cb371;
+  color: white;
+}
+
+.nav-btn.finish-btn {
+  background-color: #007bff;
+  color: white;
+}
+
+.nav-btn:hover {
+  opacity: 0.85;
+}
+
+.nav-btn:disabled {
+  background-color: #f0f0f0;
+  color: #ccc;
+  cursor: not-allowed;
+  border-color: #ccc;
+}
+
+.red-dot {
+  color: red;
+  font-weight: bold;
+}

@@ -1,0 +1,144 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f2f2f2;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px 20px;
+    min-height: 100vh;
+}
+
+.container {
+    width: 100%;
+    max-width: 1100px;
+    background: white;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    border-radius: 10px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.top-nav {
+    width: 100%;
+    background-color: white;
+    padding: 30px;
+    border-bottom: 2px solid #eee;
+}
+
+.top-nav h1 {
+    margin-bottom: 20px;
+    font-size: 24px;
+    color: #333;
+    font-weight: bold;
+}
+
+.steps-nav {
+    list-style: none;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.form-section {
+    padding: 30px;
+}
+
+
+form label {
+    font-weight: bold;
+    color: #333;
+    display: block;
+    margin-bottom: 5px;
+}
+
+form input {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 100%;
+}
+
+
+table.CustomerProfile {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table.CustomerProfile td {
+    padding: 10px;
+    vertical-align: top;
+    width: 20%;
+}
+
+
+button {
+    margin-top: 20px;
+    padding: 10px;
+    background-color: #d1f7ef;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #e6b800;
+}
+
+.CustomerProfileForm{
+    background-color: #acacac;
+    padding: 10;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.agent-section {
+    margin-top: 0px;
+}
+
+.section-title {
+    display: block;
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin-bottom: 0px;
+}
+
+.agent-inputs {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.short-input {
+    width: 80px;
+}
+
+.long-input {
+    width: 300px;
+}
+
+.agent-button {
+    padding: 6px 12px;
+    cursor: pointer;
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-weight: bold;
+    color: rgb(102, 170, 247);
+
+}
+
+.CustomerAgent {
+    background-color: #acacac;
+    padding: 10;
+    text-align: center;
+    margin-bottom: 15px;
+}
